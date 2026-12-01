@@ -1,3 +1,4 @@
+(function(){if(location.pathname.indexOf('admin')>-1)return;var id='G-LX4JQQJT9X';var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id)})();
 (function(){
 var C=window.NEWS_CONFIG||{},API=C.API_URL;if(!API)return;
 var BASE=(document.currentScript&&document.currentScript.src||'').replace(/site\.js.*$/,'');
